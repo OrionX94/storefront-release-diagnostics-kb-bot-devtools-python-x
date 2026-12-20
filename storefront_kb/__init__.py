@@ -1,0 +1,2 @@
+"""Storefront release diagnostics example."""
+
